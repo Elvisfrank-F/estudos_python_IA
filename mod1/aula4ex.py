@@ -1,6 +1,6 @@
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from aula2 import tokenizar_enunciado
+from mod1.aula2 import tokenizar_enunciado
 
 stop_words = {"as", "os", "do", "da", "de", "um", "uma", "com", "para", "que", "em", "na", "no", "por", "se"}
 

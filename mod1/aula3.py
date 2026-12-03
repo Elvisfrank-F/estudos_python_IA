@@ -1,4 +1,4 @@
-from aula2 import tokenizar_enunciado, construir_vocabulario
+from mod1.aula2 import tokenizar_enunciado, construir_vocabulario
 import math
 
 def codificar_sequencia(texto: str, vocab: dict[str, int], stop_words: set[str], tam_max: int) -> list[int]:
